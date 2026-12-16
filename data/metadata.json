@@ -1,17 +1,17 @@
 {
   "England": {
-    "updated_at": "2026-11-18 15:45:56 UTC",
-    "rows": 30034,
+    "updated_at": "2026-12-16 17:20:27 UTC",
+    "rows": 30225,
     "first_period": "2015-06-01",
-    "latest_period": "2026-10-01",
+    "latest_period": "2026-11-01",
     "providers": 329,
-    "source_files": 137
+    "source_files": 138
   },
   "Scotland": {
-    "updated_at": "2026-12-09 21:11:22 UTC",
-    "rows": 18478,
+    "updated_at": "2026-12-16 17:20:27 UTC",
+    "rows": 18508,
     "first_period": "2015-02-22",
-    "latest_period": "2026-11-29",
+    "latest_period": "2026-12-06",
     "providers": 32,
     "source_files": 1
   }
